@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "FinalBoardApp",
+    "slug": "FinalBoardApp",
+    "version": "1.0.0",
+    "orientation": "default",
+    // 💡 ADD THIS LINE to set your app icon
+    "icon": "./assets/cabonline_logo_9.png",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/cabonline_logo_9.png",
+        "backgroundColor": "#000000"
+      }
+    }
+  }
+}
